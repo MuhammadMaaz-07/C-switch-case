@@ -19,6 +19,7 @@ int main()
         break;
         case 2:
         cout<<"Subtraction";
+        cout<<endl;
         int c,d;
         cout<<"Please enter a number";
         cin>>c;
@@ -28,6 +29,7 @@ int main()
         break;
         case 3:
         cout<<"Multiplication";
+        cout<<endl;
         int e,f;
         cout<<"Please enter a number";
         cin>>e;
@@ -37,7 +39,8 @@ int main()
         break;
         case 4:
         cout<<"Division";
-        int g,h;
+        cout<<endl;
+        double g,h;
         cout<<"Please enter a number";
         cin>>g;
         cout<<"Please enter a number";
